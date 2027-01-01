@@ -1,9 +1,7 @@
-version: '3'
-
 services:
 
   nginx-api-demo:
-    image: nginx:1.21.4-alpine
+    image: nginx:1.31.11-alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
     restart: always
     ports:
       - 8080:80
